@@ -43,9 +43,9 @@ GUI or a command line console user-interface. (GUI with Model-View-Controller La
 * Store results in an instance of Micro Stream DB
   - stream-based queries for displaying results
 * Package project into Jar file and run from cli
-
-
-
+```java
+$ java -cp ./metrics.jar;./lib/* --enable-preview ie.gmit.sw.Runner
+```
 ## Useful links:
 [Project Workshop: @ 21:45](https://web.microsoftstream.com/video/92ca6d06-f35e-463b-b662-2a6bd12ffd4a)
 
