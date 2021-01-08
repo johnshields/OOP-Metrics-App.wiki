@@ -11,6 +11,17 @@
 * Now App Window handles only the GUI, and Jar Class Loader works as a backend for it.
 * App Window imports Jar Class Loader to processes the Jar Files, make new classes, and have them printed out to the GUI.
 
+# Patterns Used
+## App Window Class
+* Composite Pattern
+* Strategy Pattern
+## Jar File Factory
+* Singleton
+
+
+
+
+
 
 The following UML diagram shows a suite of classes in the redesign of the application:
 
