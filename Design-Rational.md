@@ -1,32 +1,25 @@
-<p align="center">
-<img src="PAGE HEADER">
-</p>
+<h1 align="center">Metrics App</h1>
 
-<h2 align="center">John Shields - G00348436</h2>
+<h2 align="center">John Shields</h2>
 
 # Design Rational
+Beginning the Application's design, the Class 'App Window' was first created for the Graphical User Interface (GUI), based on the Composite Pattern.
+The Runner Class was then created to work along with App Window to Launch the GUI. 
+To create a scene for the GUI, the Strategy Pattern was implemented. 
+App Window was designed to process the Jar files and print them to the GUI. 
+For this to work, the Class 'Jar Filer' was created to handle the files. 
+The 'JarFileFactory' Class was designed as a Singleton that creates a model for the files. 
+App Window then gets the Singleton instance to create the classes. Once this was working, 'Jar File Processor' was created to abstract the file processing and implement it here. 
+Now App Window handles only the GUI, and Jar File Processor works as a backend for it. 
+Therefore, App Window imports Jar File Processor to process the files and make the classes.
 
-* A Class called 'App Window' was created for the GUI. Here the Jar Files were being processed and printed to the GUI.
-* Once this was working, the Classes called 'Jar Class Loader' was created to abstract the Jar File processing and have it here instead.
-* Now App Window handles only the GUI, and Jar Class Loader works as a backend for it.
-* App Window imports Jar Class Loader to processes the Jar Files, make new classes, and have them printed out to the GUI.
-
-# Patterns Used
-## App Window Class
-* Composite Pattern
-* Strategy Pattern
-## Jar File Factory
-* Singleton
-
-
-
-
-
+In conclusion, the Application's design has App Window working as a front-end, which works together with the Jar File Processor. 
+Jar File Processor processes the files which are handled by Jar File Factory and Jar Filer.
 
 The following UML diagram shows a suite of classes in the redesign of the application:
 
 <p align="center">
-<img src="UML DIAGRAM">
+<img src="https://i.ibb.co/tYLRjfn/Metrics-App-UML.png">
 </p>
 
 <h3 align="center">END OF DESIGN RATIONAL</h3>
