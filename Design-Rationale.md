@@ -2,7 +2,7 @@
 
 <h2 align="center">John Shields</h2>
 
-# Design Rational
+# Design Rationale
 Beginning the Application's design, the Class 'App Window' was first created for the Graphical User Interface (GUI), based on the Composite Pattern.
 The Runner Class was then created to work along with App Window to Launch the GUI. 
 To create a scene for the GUI, the Strategy Pattern was implemented. 
