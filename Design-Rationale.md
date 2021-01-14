@@ -19,7 +19,7 @@ Jar File Processor processes the files which are handled by Jar File Factory and
 The following UML diagram shows a suite of classes in the redesign of the application:
 
 <p align="center">
-<img src="https://i.ibb.co/tYLRjfn/Metrics-App-UML.png">
+<img src="https://i.ibb.co/C8pNjZL/OOP-Metrics-App-UML.png">
 </p>
 
 <h3 align="center">END OF DESIGN RATIONAL</h3>
