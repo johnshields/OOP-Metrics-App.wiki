@@ -8,9 +8,9 @@ Application Archive (JAR) and calculates one or more design and structural metri
 of the component classes in its object graph. Use any number of or combination of metrics...
 * INCLUDING
   - LOCs
-   - count the lines of code
+    - count the lines of code
   - SLOC
-   - count the lines of code with out spaces & comments
+    - count the lines of code with out spaces & comments
   - CP
   - cyclomatic complexity
   - positional stability ('easiest one')
