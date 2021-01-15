@@ -18,7 +18,7 @@ Therefore, App Window imports Jar File Processor to process the files and make t
 In conclusion, the Application's design has App Window working as a front-end, which works together with the Jar File Processor. 
 Jar File Processor processes the files which are handled by Jar File Factory and Jar Filer.
 
-The following UML diagram shows a suite of classes in the redesign of the application:
+The following UML diagram shows a suite of classes in the design of the application:
 
 <p align="center">
 <img src="https://i.ibb.co/C8pNjZL/OOP-Metrics-App-UML.png">
