@@ -20,7 +20,7 @@ of the component classes in its object graph. Use any number of or combination o
 
 *  Application should process a JAR archive provided by a user
   - Compute one or more metrics for each class and present the results in a structured format, i.e. a JavaFX
-GUI or a command line console user-interface. (GUI with Model-View-Controller Lab)
+GUI or a command-line console user-interface. (GUI with Model-View-Controller Lab)
 
 
 * The results should be stored in an instance of Micro Stream DB - (Object Persistence Lab)
@@ -28,7 +28,7 @@ GUI or a command line console user-interface. (GUI with Model-View-Controller La
   - Singleton pattern
 
 
-* UML diagram of your design, README (design rationale) and Java Docs.
+* UML diagram of your design, README (design rationale), and Java Docs.
 
 * Do NOT use <u>modules.</u>
 
@@ -38,8 +38,8 @@ GUI or a command line console user-interface. (GUI with Model-View-Controller La
 *Do the following*:
 * Through a GUI or UI (Java FX) - let a Jar file be able to be specified
 * Use metrics LOC, SLOC & positional stability
- - Processes Jar File - then outputs the SLOC, LOC etc...
 * Process a JAR archive provided by a user
+  - then outputs the SLOC, LOC, etc...
 * Store results in an instance of Micro Stream DB
   - stream-based queries for displaying results
 * Package project into Jar file and run from cli
